@@ -1,0 +1,25 @@
+# ---- Windows / Visual Studio / CMake (pc/) ----
+out/
+build/
+**/CMakeFiles/
+**/CMakeCache.txt
+.vs/
+*.user
+vcpkg_installed/
+backups/
+
+# ---- Android / Gradle (android/) ----
+.gradle/
+.kotlin/
+**/build/
+local.properties
+*.iml
+.idea/
+captures/
+
+# ---- misc ----
+*.log
+*.png
+*.tmp
+Thumbs.db
+.DS_Store
